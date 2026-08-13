@@ -1,0 +1,48 @@
+@media (max-width: 991px) {
+  .navbar {
+    background: #fff !important;
+  }
+  .navbar .nav-link,
+  .navbar .navbar-brand {
+    color: var(--dark) !important;
+  }
+  .nav-link {
+    margin: 8px 0;
+  }
+  .hero {
+    min-height: 690px;
+  }
+  .section {
+    padding: 75px 0;
+  }
+  .floating-card {
+    right: 10px;
+  }
+  .masonry {
+    columns: 2;
+  }
+}
+
+@media (max-width: 575px) {
+  .hero h1 {
+    font-size: 2.75rem;
+  }
+  .stat-strip div {
+    padding: 12px;
+  }
+  .counter-box {
+    border: 0;
+  }
+  .cta {
+    padding: 42px 25px;
+  }
+  .masonry {
+    columns: 1;
+  }
+  .page-hero {
+    padding: 140px 0 75px;
+  }
+  .section-title {
+    font-size: 2rem;
+  }
+}
